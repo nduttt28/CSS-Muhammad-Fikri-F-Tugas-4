@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Frame</title>
+
+    <style>
+        frameset {
+            border: 5px solid #1e272e;
+        }
+
+        frame {
+            border: 2px solid #0f3460;
+        }
+
+        frame[name="content"] {
+            border: 3px solid #00c3ff;
+        }
+    </style>
+</head>
+
+<frameset rows="16%,7%,*,10%" border="3">
+    <frame src="header.html"></frame>
+    <frame src="nav.html" scrolling="no"></frame>
+
+    <frameset cols="20%,60%,20%">
+        <frame src="left.html"></frame>
+        <frame src="home.html" name="content"></frame>
+        <frame src="right.html"></frame>
+    </frameset>
+    
+    <frame src="footer.html" scrolling="no"></frame>
+</frameset>
+
+</html>

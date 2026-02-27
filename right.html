@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Right Content</title>
+
+    <style>
+        body {
+            background-color: #1e272e;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        fieldset {
+            border: 2px solid #00a8ff;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 20px;
+            background-color: #2f3640;
+        }
+
+        legend {
+            color: #00a8ff;
+            font-size: 15px;
+            padding: 5px 10px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            margin: 8px 0;
+        }
+
+        a {
+            text-decoration: none;
+            color: #f5f6fa;
+            display: block;
+            padding: 8px 12px;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        a:hover {
+            background-color: #00a8ff;
+            color: #1e272e;
+            transform: translateX(5px);
+        }
+
+        /* Biar section kedua beda warna dikit */
+        fieldset:nth-of-type(2) {
+            border-color: #e67e22;
+        }
+
+        fieldset:nth-of-type(2) legend {
+            color: #e67e22;
+        }
+
+        fieldset:nth-of-type(2) a:hover {
+            background-color: #e67e22;
+            color: white;
+        }
+    </style>
+</head>
+
+<body bgcolor="#40739e">
+
+<fieldset>
+    <legend><b>Materi Fullstack Development</b></legend>
+    <ul>
+        <li><a href="https://learning.nfacademy.id/course/view.php?id=37" target="_blank">Desain Web</a></li>
+        <li><a href="https://learning.nfacademy.id/course/view.php?id=36" target="_blank">UI/UX</a></li>
+        <li><a href="https://learning.nfacademy.id/course/view.php?id=31" target="_blank">Github</a></li>
+        <li><a href="https://learning.nfacademy.id/course/view.php?id=35" target="_blank">JavaScript</a></li>
+        <li><a href="https://learning.nfacademy.id/course/view.php?id=30" target="_blank">React JS</a></li>
+    </ul>
+</fieldset>
+
+<fieldset>
+    <legend><b>Other Pages</b></legend>
+    <ul>
+        <li><a href="home.html" target="content">Home</a></li>
+        <li><a href="myStudy.html" target="content">MyStudy</a></li>
+        <li><a href="gallery.html" target="content">Gallery</a></li>
+    </ul>
+</fieldset>
+
+</body>
+</html>
